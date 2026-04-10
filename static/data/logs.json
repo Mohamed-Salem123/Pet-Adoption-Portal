@@ -1,0 +1,476 @@
+[
+  {
+    "id": "1",
+    "userId": "7dff0eb0-b4c8-48c6-84cf-71d4647b0292",
+    "userName": "user1",
+    "action": "feed",
+    "petName": "Luna",
+    "cost": 5,
+    "timestamp": "2025-04-12T01:11:42.515Z"
+  },
+  {
+    "id": "6c69ee91-e8af-447c-8d21-4af2fb37e5f7",
+    "userId": "3c99375b-b00e-4986-baaa-5cae3362d113",
+    "userName": "user",
+    "action": "adopted",
+    "petName": "Colt",
+    "timestamp": "2025-04-12T01:28:53.761Z"
+  },
+  {
+    "id": "cf653eff-3d3d-4d5d-9e1b-c0548ded898f",
+    "userId": "3c99375b-b00e-4986-baaa-5cae3362d113",
+    "userName": "user",
+    "action": "fed",
+    "petName": "Colt",
+    "cost": 5,
+    "timestamp": "2025-04-12T01:29:07.493Z"
+  },
+  {
+    "id": "dbcebc65-94a2-4c3d-86ca-99285c78df88",
+    "userId": "3c99375b-b00e-4986-baaa-5cae3362d113",
+    "userName": "user",
+    "action": "played with",
+    "petName": "Colt",
+    "cost": 10,
+    "timestamp": "2025-04-12T01:29:10.360Z"
+  },
+  {
+    "id": "18c26864-a72f-4e35-be4e-9fe3bea4d90e",
+    "userId": "3c99375b-b00e-4986-baaa-5cae3362d113",
+    "userName": "user",
+    "action": "fed",
+    "petName": "Colt",
+    "cost": 5,
+    "timestamp": "2025-04-12T01:29:11.383Z"
+  },
+  {
+    "id": "1da9b352-b229-4e35-84a7-419770692103",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "userName": "user2",
+    "action": "bought food",
+    "cost": 10,
+    "timestamp": "2025-04-13T00:22:07.042Z"
+  },
+  {
+    "id": "71b3b11e-c9aa-40f0-a609-3aeb979e9762",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "userName": "user2",
+    "action": "fed",
+    "petName": "Buddy",
+    "cost": 5,
+    "timestamp": "2025-04-13T00:22:15.650Z"
+  },
+  {
+    "id": "160d5bb8-d38a-449b-b350-6a160057c8ca",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "userName": "user2",
+    "action": "returned",
+    "petName": "Buddy",
+    "cost": 20,
+    "resultingBudget": -10,
+    "timestamp": "2025-04-13T00:50:08.344Z"
+  },
+  {
+    "id": "107aa39d-3899-4f67-bf25-08628f72a675",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "userName": "user2",
+    "action": "adopted",
+    "petName": "Buddy",
+    "timestamp": "2025-04-13T00:50:27.082Z"
+  },
+  {
+    "id": "f98cbd9d-23db-4460-933c-66b3f0dac67e",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "userName": "user2",
+    "action": "returned",
+    "petName": "Buddy",
+    "cost": 20,
+    "resultingBudget": -20,
+    "timestamp": "2025-04-13T10:23:41.443Z"
+  },
+  {
+    "id": "6f29b75e-5932-4080-9adf-39f1ae99ab3b",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "userName": "user2",
+    "action": "adopted",
+    "petName": "Buddy",
+    "timestamp": "2025-04-13T10:24:26.478Z"
+  },
+  {
+    "id": "9a0cbc2c-536b-4fbe-83be-d2cc9cc11136",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "bought food",
+    "cost": 10,
+    "timestamp": "2025-04-13T11:56:34.777Z"
+  },
+  {
+    "id": "e780f01b-3127-4e08-af38-3161b0ca30de",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "bought toy",
+    "cost": 15,
+    "timestamp": "2025-04-13T11:56:41.398Z"
+  },
+  {
+    "id": "e929c0fa-82ff-4ce6-9e47-98032e33e294",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "bought treat",
+    "cost": 5,
+    "timestamp": "2025-04-13T11:56:43.477Z"
+  },
+  {
+    "id": "d71c88f6-e022-41e7-a7f7-05b3f53e392e",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "userName": "user2",
+    "action": "bought food",
+    "cost": 10,
+    "timestamp": "2025-04-13T11:58:20.377Z"
+  },
+  {
+    "id": "6c5617ae-c498-41c9-9b41-4a18abd46aa2",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "userName": "user2",
+    "action": "fed",
+    "petName": "Buddy",
+    "cost": 5,
+    "timestamp": "2025-04-13T11:58:25.332Z"
+  },
+  {
+    "id": "468e5ccc-aabc-47d8-9000-5823910f71f3",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "adopted",
+    "petName": "Whiskers",
+    "timestamp": "2025-04-13T11:59:06.981Z"
+  },
+  {
+    "id": "b2601d6a-63a1-4109-b643-4beb9ab44c04",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "fed",
+    "petName": "Whiskers",
+    "cost": 5,
+    "timestamp": "2025-04-13T11:59:13.499Z"
+  },
+  {
+    "id": "7658b082-ce39-4945-824b-44957bbdbfb2",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "fed",
+    "petName": "Whiskers",
+    "cost": 5,
+    "timestamp": "2025-04-13T11:59:16.123Z"
+  },
+  {
+    "id": "694ff90c-186f-441e-a5a2-ad6555947555",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "fed",
+    "petName": "Whiskers",
+    "cost": 5,
+    "timestamp": "2025-04-13T11:59:20.047Z"
+  },
+  {
+    "id": "03305332-403d-4edc-9a68-90e60b840a77",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "played with",
+    "petName": "Whiskers",
+    "cost": 10,
+    "timestamp": "2025-04-13T11:59:23.933Z"
+  },
+  {
+    "id": "7f0ed527-bc35-4493-b573-b96707e8c810",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "played with",
+    "petName": "Whiskers",
+    "cost": 10,
+    "timestamp": "2025-04-13T11:59:25.926Z"
+  },
+  {
+    "id": "8bb31312-1679-45b6-a900-6fc4e1c27e2a",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "played with",
+    "petName": "Whiskers",
+    "cost": 10,
+    "timestamp": "2025-04-13T11:59:26.657Z"
+  },
+  {
+    "id": "e7f3bf67-852e-437d-b28c-28c3ea0bc85e",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "played with",
+    "petName": "Whiskers",
+    "cost": 10,
+    "timestamp": "2025-04-13T11:59:27.641Z"
+  },
+  {
+    "id": "1470b59d-5181-4c9a-9d83-c691c7d16dad",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "fed",
+    "petName": "Whiskers",
+    "cost": 5,
+    "timestamp": "2025-04-13T11:59:29.171Z"
+  },
+  {
+    "id": "07dfbf0b-f278-415c-8f64-492c3b67d0ad",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "fed",
+    "petName": "Whiskers",
+    "cost": 5,
+    "timestamp": "2025-04-13T11:59:29.826Z"
+  },
+  {
+    "id": "0e95ed0f-39a7-4c0f-9ac3-7d76300c6d0c",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "played with",
+    "petName": "Whiskers",
+    "cost": 10,
+    "timestamp": "2025-04-13T11:59:33.148Z"
+  },
+  {
+    "id": "6fef31bf-3c3d-48f5-86e5-95d2ccf814db",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "played with",
+    "petName": "Whiskers",
+    "cost": 10,
+    "timestamp": "2025-04-13T11:59:33.821Z"
+  },
+  {
+    "id": "e78bea0b-6a07-409a-8dcc-f508517020f6",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "fed",
+    "petName": "Whiskers",
+    "cost": 5,
+    "timestamp": "2025-04-15T22:04:32.161Z"
+  },
+  {
+    "id": "2fe09248-4694-4d4a-8984-5293ec207daa",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "played with",
+    "petName": "Whiskers",
+    "cost": 10,
+    "timestamp": "2025-04-15T22:04:37.434Z"
+  },
+  {
+    "id": "d84609cb-dc52-4caf-abca-aa3f053eabe1",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "played with",
+    "petName": "Whiskers",
+    "cost": 10,
+    "timestamp": "2025-04-15T22:04:40.581Z"
+  },
+  {
+    "id": "c89af933-7e36-4266-b964-f84a5b30126d",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "fed",
+    "petName": "Whiskers",
+    "cost": 0,
+    "timestamp": "2025-04-15T22:16:01.760Z"
+  },
+  {
+    "id": "06f880c8-2375-40fa-b86b-f4ca2952233d",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "fed",
+    "petName": "Whiskers",
+    "cost": 0,
+    "timestamp": "2025-04-15T22:16:02.469Z"
+  },
+  {
+    "id": "24c5bd30-3c98-4dd2-a3d7-5280044cdb9f",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "fed",
+    "petName": "Whiskers",
+    "cost": 0,
+    "timestamp": "2025-04-15T22:22:42.705Z"
+  },
+  {
+    "id": "3cbecbce-ca33-464e-afa0-5fff2efaf1f2",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "played with",
+    "petName": "Whiskers",
+    "cost": 0,
+    "timestamp": "2025-04-15T22:22:48.290Z"
+  },
+  {
+    "id": "f8a901e7-1f0c-45bb-b9c7-ffea10856874",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "fed",
+    "petName": "Whiskers",
+    "cost": 0,
+    "timestamp": "2025-04-15T22:51:16.215Z"
+  },
+  {
+    "id": "de486851-3fc9-477a-9604-f8e2d8be54b9",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "played with",
+    "petName": "Whiskers",
+    "cost": 0,
+    "timestamp": "2025-04-15T22:51:18.677Z"
+  },
+  {
+    "id": "928f9e41-5070-4b3e-ab6c-786ee23e7f26",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "adopted",
+    "petName": "Golden",
+    "timestamp": "2025-04-16T09:31:17.931Z"
+  },
+  {
+    "id": "a16a02e3-d5c8-4c38-b9ee-f63df86be001",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "returned",
+    "petName": "Golden",
+    "cost": 20,
+    "resultingBudget": 1000029,
+    "timestamp": "2025-04-16T09:31:39.605Z"
+  },
+  {
+    "id": "79f22cae-4996-4dd2-bb2e-7b5c84d668a8",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "bought food",
+    "cost": 5,
+    "timestamp": "2025-04-16T09:33:20.335Z"
+  },
+  {
+    "id": "effcf3ef-96c7-44ef-9a00-0816435e04c4",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "bought toy",
+    "cost": 10,
+    "timestamp": "2025-04-16T09:33:22.618Z"
+  },
+  {
+    "id": "da81a4a9-dc2a-40dc-86d4-cdc2252dc3e0",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "bought food",
+    "cost": 5,
+    "timestamp": "2025-04-16T09:33:25.488Z"
+  },
+  {
+    "id": "7ec01977-0a10-494f-93c7-24d7a8dae9ee",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "bought toy",
+    "cost": 10,
+    "timestamp": "2025-04-16T09:33:28.212Z"
+  },
+  {
+    "id": "128ece3e-5694-481e-ab2f-5df904abc6f4",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "userName": "user2",
+    "action": "adopted",
+    "petName": "Rocky",
+    "timestamp": "2025-04-16T09:35:08.003Z"
+  },
+  {
+    "id": "559b0570-a257-4453-89ba-d9542448d100",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "userName": "user2",
+    "action": "returned",
+    "petName": "Rocky",
+    "cost": 20,
+    "resultingBudget": 15,
+    "timestamp": "2025-04-16T09:35:22.783Z"
+  },
+  {
+    "id": "6260115e-d18c-4ff2-8e69-fbf8352855cb",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "bought food",
+    "cost": 5,
+    "timestamp": "2025-04-16T09:47:08.220Z"
+  },
+  {
+    "id": "7d32204e-6097-428b-bafa-43b7f50df18d",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "bought toy",
+    "cost": 10,
+    "timestamp": "2025-04-16T09:47:10.634Z"
+  },
+  {
+    "id": "c85d79f7-473d-4291-823f-c1c243161e1b",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "fed",
+    "petName": "Whiskers",
+    "cost": 0,
+    "timestamp": "2025-04-16T09:47:14.614Z"
+  },
+  {
+    "id": "bcfb2abc-9eec-4c6c-9272-632823a79237",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "played with",
+    "petName": "Whiskers",
+    "cost": 0,
+    "timestamp": "2025-04-16T09:47:16.449Z"
+  },
+  {
+    "id": "34f35748-8391-4651-aeac-ae6ba3192722",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "adopted",
+    "petName": "Golden",
+    "timestamp": "2025-04-16T09:52:20.697Z"
+  },
+  {
+    "id": "ebe5220a-502d-4202-8a35-2bd4be9f755d",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "returned",
+    "petName": "Golden",
+    "cost": 20,
+    "resultingBudget": 999984,
+    "timestamp": "2025-04-16T09:52:53.292Z"
+  },
+  {
+    "id": "f81409dc-5a60-4a0a-b807-c5d8c46787a8",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "adopted",
+    "petName": "Golden",
+    "timestamp": "2025-04-16T09:53:00.927Z"
+  },
+  {
+    "id": "61e1f1b6-d58d-46f0-8bab-b8dc675cfbd7",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "returned",
+    "petName": "Golden",
+    "cost": 20,
+    "resultingBudget": 999964,
+    "timestamp": "2025-04-16T09:53:02.799Z"
+  },
+  {
+    "id": "fd3f39ea-13f6-49ed-8bc6-3063ad3b200a",
+    "userId": "admin",
+    "userName": "admin",
+    "action": "returned",
+    "petName": "Golden",
+    "cost": 20,
+    "resultingBudget": 999944,
+    "timestamp": "2025-04-16T09:53:13.302Z"
+  }
+]

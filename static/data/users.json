@@ -1,0 +1,80 @@
+[
+  {
+    "id": "admin",
+    "name": "admin",
+    "passwordHash": "$2b$10$otD8HxlvrMc6w5I1LrS5q.qRszi5QUFDZ2Cm9PvkaUC3te5dUgFHi",
+    "budget": 999954,
+    "role": "admin",
+    "lastCoinEarning": "2025-04-16T09:54:54.306Z",
+    "inventory": {
+      "food": 992,
+      "toy": 992,
+      "treat": 1000
+    }
+  },
+  {
+    "id": "64edd6bd-bcf5-4add-bff7-298fdfe50d69",
+    "name": "testuser",
+    "passwordHash": "$2b$10$28njvTU1ndBVmbBNsyJGf.ZICbWzFgxbH0hgY81IScVr4exXZROm6",
+    "budget": 30,
+    "role": "user",
+    "inventory": {
+      "food": 4,
+      "toy": 1,
+      "treat": 1
+    },
+    "lastCoinEarning": "2025-04-11T23:40:38.392Z"
+  },
+  {
+    "id": "3c99375b-b00e-4986-baaa-5cae3362d113",
+    "name": "user",
+    "passwordHash": "$2b$10$UPBup0UE4gbcP/KwM10U/.eQbtrsfQVkzmUD1PgW/EoMsglj81q7i",
+    "budget": 40,
+    "role": "user",
+    "inventory": {
+      "food": 0,
+      "toy": 0,
+      "treat": 1
+    },
+    "lastCoinEarning": "2025-04-12T01:29:03.513Z"
+  },
+  {
+    "id": "f8b4c5e1-83f6-4326-9b5c-f9c8b82e9f0a",
+    "name": "john",
+    "passwordHash": "$2b$10$6HvkHs1KJBKKEEoJw3DPzOYBZXm5.h8Spj/WBvLHBY0ujEVqK0YQC",
+    "budget": 50,
+    "role": "user",
+    "inventory": {
+      "food": 2,
+      "toy": 1,
+      "treat": 1
+    },
+    "lastCoinEarning": "2025-04-11T23:40:38.392Z"
+  },
+  {
+    "id": "7dff0eb0-b4c8-48c6-84cf-71d4647b0292",
+    "name": "user1",
+    "passwordHash": "$2b$10$A5/6FUjxa9UVTQsRqNpZTuCajZVHRwTCuuas4RXiLVo6QfIIhdMfe",
+    "budget": 5,
+    "role": "user",
+    "inventory": {
+      "food": 0,
+      "toy": 0,
+      "treat": 1
+    },
+    "lastCoinEarning": "2025-04-13T00:23:47.444Z"
+  },
+  {
+    "id": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "name": "user2",
+    "passwordHash": "$2b$10$8AdfYMTbDFIFB75KbTwItOCEgOhWKx7gGoDaxnKWtdN9l63CWWd.K",
+    "budget": 25,
+    "role": "user",
+    "inventory": {
+      "food": 0,
+      "toy": 0,
+      "treat": 3
+    },
+    "lastCoinEarning": "2025-04-22T17:26:08.246Z"
+  }
+]

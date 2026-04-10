@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ee357bcb-aae5-4116-b71a-17da5a3b9a02",
+    "userId": "64edd6bd-bcf5-4add-bff7-298fdfe50d69",
+    "petId": "pet-1",
+    "action": "adopt",
+    "timestamp": "2025-04-11T23:40:51.121Z"
+  },
+  {
+    "id": "ab82d162-c3d2-490e-b6de-15d9fd347612",
+    "userId": "64edd6bd-bcf5-4add-bff7-298fdfe50d69",
+    "petId": "pet-1",
+    "action": "feed",
+    "cost": 5,
+    "timestamp": "2025-04-11T23:41:01.105Z"
+  },
+  {
+    "id": "a51fc2e5-0cec-49af-91d3-f2ce038dda76",
+    "userId": "64edd6bd-bcf5-4add-bff7-298fdfe50d69",
+    "action": "bought food",
+    "cost": 10,
+    "timestamp": "2025-04-11T23:41:09.916Z"
+  },
+  {
+    "id": "04d86ddb-2a0e-454f-bea9-fbd6fd3aab1c",
+    "userId": "64edd6bd-bcf5-4add-bff7-298fdfe50d69",
+    "petId": "pet-1",
+    "action": "feed",
+    "cost": 5,
+    "timestamp": "2025-04-11T23:41:29.868Z"
+  },
+  {
+    "id": "27204604-d556-4808-8214-4f6e7e69a905",
+    "userId": "7dff0eb0-b4c8-48c6-84cf-71d4647b0292",
+    "petId": "pet-2",
+    "action": "adopt",
+    "timestamp": "2025-04-12T00:09:16.390Z"
+  },
+  {
+    "id": "54497f4f-cb83-44b9-86b7-2e4cb54af4ea",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "petId": "6925f693-d076-4a12-a7f2-73a273d0f830",
+    "action": "adopt",
+    "timestamp": "2025-04-12T00:15:06.109Z"
+  },
+  {
+    "id": "fd4e4eec-27d3-4282-a2fe-100d43234f17",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "action": "bought food",
+    "timestamp": "2025-04-12T00:24:32.295Z",
+    "cost": 10
+  },
+  {
+    "id": "2b5ec62c-5fd5-4bf8-9f53-e2f841cc0638",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "action": "bought toy",
+    "timestamp": "2025-04-12T00:24:41.213Z",
+    "cost": 15
+  },
+  {
+    "id": "ee3d3df0-c744-49c7-b0e4-21a730cd5615",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "action": "bought treat",
+    "timestamp": "2025-04-12T00:24:43.748Z",
+    "cost": 5
+  },
+  {
+    "id": "4ec0ed7b-ee35-4f89-9505-a6d27aa04ef2",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "action": "bought treat",
+    "timestamp": "2025-04-12T00:24:46.698Z",
+    "cost": 5
+  },
+  {
+    "id": "def3a3f5-796c-4d71-b562-eb5050eaee2f",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "action": "bought toy",
+    "timestamp": "2025-04-12T00:24:56.827Z",
+    "cost": 15
+  },
+  {
+    "id": "a4ed036a-66f7-4e29-9842-5bbd4987da1a",
+    "userId": "7dff0eb0-b4c8-48c6-84cf-71d4647b0292",
+    "action": "bought food",
+    "timestamp": "2025-04-12T00:40:01.905Z",
+    "cost": 10
+  },
+  {
+    "id": "6eeb1bd9-97d4-4c38-be56-20817acf7498",
+    "userId": "7dff0eb0-b4c8-48c6-84cf-71d4647b0292",
+    "action": "bought food",
+    "timestamp": "2025-04-12T00:45:03.060Z",
+    "cost": 10
+  },
+  {
+    "id": "e3c49507-3aa8-4e7d-987a-e3e5a04e8d07",
+    "userId": "7dff0eb0-b4c8-48c6-84cf-71d4647b0292",
+    "action": "bought toy",
+    "timestamp": "2025-04-12T00:45:09.154Z",
+    "cost": 15
+  },
+  {
+    "id": "c2a67061-51dd-460a-9b75-57fa304bc9e3",
+    "userId": "7dff0eb0-b4c8-48c6-84cf-71d4647b0292",
+    "action": "bought food",
+    "timestamp": "2025-04-12T00:45:29.765Z",
+    "cost": 10
+  },
+  {
+    "id": "00171900-6df4-4ca9-8db4-12dee5b936aa",
+    "userId": "7dff0eb0-b4c8-48c6-84cf-71d4647b0292",
+    "action": "bought toy",
+    "timestamp": "2025-04-12T00:54:22.997Z",
+    "cost": 15
+  },
+  {
+    "id": "cc59cfae-61a9-4e6a-a083-94de72902afc",
+    "userId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "action": "bought food",
+    "timestamp": "2025-04-12T01:02:44.047Z",
+    "cost": 10
+  },
+  {
+    "id": "d3ecb9a0-5a88-4ae9-b180-b41fe2f82896",
+    "userId": "7dff0eb0-b4c8-48c6-84cf-71d4647b0292",
+    "action": "bought food",
+    "timestamp": "2025-04-12T01:11:46.320Z",
+    "cost": 10
+  }
+]

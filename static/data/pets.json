@@ -1,0 +1,60 @@
+[
+  {
+    "id": "pet-1",
+    "name": "Max",
+    "typeId": "puppy",
+    "hunger": 29.999999999999705,
+    "happiness": 37.50000000000071,
+    "createdAt": "2025-04-12T00:00:00Z",
+    "adoptedBy": "64edd6bd-bcf5-4add-bff7-298fdfe50d69",
+    "ownerId": "64edd6bd-bcf5-4add-bff7-298fdfe50d69"
+  },
+  {
+    "id": "pet-2",
+    "name": "Luna",
+    "typeId": "kitten",
+    "hunger": 89.99999999999957,
+    "happiness": 87.50000000000071,
+    "createdAt": "2025-04-12T00:00:00Z",
+    "adoptedBy": "7dff0eb0-b4c8-48c6-84cf-71d4647b0292",
+    "ownerId": "7dff0eb0-b4c8-48c6-84cf-71d4647b0292"
+  },
+  {
+    "id": "6925f693-d076-4a12-a7f2-73a273d0f830",
+    "name": "Buddy",
+    "typeId": "puppy",
+    "hunger": 59.999999999999574,
+    "happiness": 27.50000000000039,
+    "createdAt": "2025-04-11T23:36:41.627Z",
+    "adoptedBy": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b",
+    "ownerId": "15b3fbb5-154a-4f71-b0fe-7c86dbea068b"
+  },
+  {
+    "id": "19f18ddc-cf71-4e56-b0a2-c0381ef89955",
+    "name": "Whiskers",
+    "typeId": "kitten",
+    "hunger": 29.279999999999664,
+    "happiness": 77.95000000000068,
+    "createdAt": "2025-04-11T23:36:58.762Z",
+    "adoptedBy": "admin",
+    "ownerId": "admin"
+  },
+  {
+    "id": "bf5e8ab8-5aef-4e6f-9a2d-de103bf51572",
+    "name": "Rocky",
+    "typeId": "puppy",
+    "hunger": 50,
+    "happiness": 50,
+    "createdAt": "2025-04-11T23:37:13.089Z"
+  },
+  {
+    "id": "074d23a8-6875-4ff1-a10e-2de1ce8d40f3",
+    "name": "Colt",
+    "typeId": "kitten",
+    "hunger": 19.999999999999925,
+    "happiness": 67.50000000000071,
+    "createdAt": "2025-04-12T01:26:58.784Z",
+    "adoptedBy": "3c99375b-b00e-4986-baaa-5cae3362d113",
+    "ownerId": "3c99375b-b00e-4986-baaa-5cae3362d113"
+  }
+]

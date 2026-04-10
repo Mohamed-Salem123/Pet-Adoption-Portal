@@ -1,0 +1,16 @@
+[
+  {
+    "id": "puppy",
+    "name": "Puppy",
+    "icon": "🐶"
+  },
+  {
+    "id": "kitten",
+    "name": "Kitten",
+    "icon": "🐱"
+  },
+  {
+    "id": "Rabbit",
+    "name": "Rabbit"
+  }
+]
